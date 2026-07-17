@@ -1,0 +1,334 @@
+concept_id,customer_comment,pain_point_statement,objection_theme,requested_capability
+C001,Integration with our existing systems looks difficult.,manual data entry,complexity,offline mode
+C001,Finally something that fits how we actually work.,lack of visibility,readiness,API access
+C001,Finally something that fits how we actually work.,slow reporting,readiness,role-based permissions
+C001,"Interesting idea, need to see more before deciding.",delayed approvals,needs more evidence,role-based permissions
+C001,We already have a tool that does most of this.,slow reporting,integration risk,offline mode
+C001,We would pay for this today if it were ready.,duplicate work,value/ROI,offline mode
+C001,Our manager already asked when this can go live.,poor forecasting,value/ROI,mobile app
+C001,Not sure this solves a problem we actually have.,poor forecasting,pricing,multi-language support
+C001,The demo answered questions we've had for months.,duplicate work,value/ROI,offline mode
+C001,Depends on how it performs at scale.,manual data entry,needs more evidence,offline mode
+C001,Integration with our existing systems looks difficult.,duplicate work,complexity,role-based permissions
+C001,We already have a tool that does most of this.,slow reporting,complexity,role-based permissions
+C001,The demo answered questions we've had for months.,slow reporting,value/ROI,mobile app
+C001,Too complex for our team to adopt quickly.,delayed approvals,integration risk,multi-language support
+C001,We already have a tool that does most of this.,manual data entry,integration risk,role-based permissions
+C001,We would pay for this today if it were ready.,poor forecasting,value/ROI,offline mode
+C001,We would pay for this today if it were ready.,lack of visibility,value/ROI,multi-language support
+C001,Integration with our existing systems looks difficult.,poor forecasting,pricing,role-based permissions
+C001,We would pay for this today if it were ready.,manual data entry,value/ROI,role-based permissions
+C001,We would pay for this today if it were ready.,slow reporting,value/ROI,mobile app
+C002,The demo answered questions we've had for months.,delayed approvals,value/ROI,mobile app
+C002,"Interesting idea, need to see more before deciding.",lack of visibility,needs more evidence,custom alerts
+C002,Depends on how it performs at scale.,manual data entry,needs more evidence,custom alerts
+C002,Would like a longer trial before committing.,compliance overhead,needs more evidence,role-based permissions
+C002,"Interesting idea, need to see more before deciding.",compliance overhead,needs more evidence,mobile app
+C002,We would pay for this today if it were ready.,delayed approvals,readiness,mobile app
+C002,Our manager already asked when this can go live.,poor forecasting,value/ROI,multi-language support
+C002,Not sure this solves a problem we actually have.,lack of visibility,pricing,mobile app
+C002,Integration with our existing systems looks difficult.,delayed approvals,redundant tool,multi-language support
+C002,Finally something that fits how we actually work.,compliance overhead,readiness,offline mode
+C002,We already have a tool that does most of this.,delayed approvals,pricing,mobile app
+C002,We would pay for this today if it were ready.,slow reporting,value/ROI,role-based permissions
+C002,The demo answered questions we've had for months.,compliance overhead,readiness,multi-language support
+C002,Our manager already asked when this can go live.,compliance overhead,readiness,multi-language support
+C002,We would pay for this today if it were ready.,slow reporting,readiness,role-based permissions
+C002,Integration with our existing systems looks difficult.,poor forecasting,integration risk,custom alerts
+C002,Too complex for our team to adopt quickly.,poor forecasting,redundant tool,offline mode
+C002,Not sure this solves a problem we actually have.,duplicate work,redundant tool,multi-language support
+C002,This would save our team hours every week.,poor forecasting,value/ROI,role-based permissions
+C002,We already have a tool that does most of this.,duplicate work,complexity,offline mode
+C002,Finally something that fits how we actually work.,slow reporting,value/ROI,API access
+C002,Finally something that fits how we actually work.,delayed approvals,value/ROI,mobile app
+C002,The demo answered questions we've had for months.,delayed approvals,readiness,offline mode
+C002,Pricing would need to be very low for us to consider it.,manual data entry,redundant tool,role-based permissions
+C002,Integration with our existing systems looks difficult.,poor forecasting,redundant tool,mobile app
+C002,We would pay for this today if it were ready.,poor forecasting,value/ROI,offline mode
+C002,Would like a longer trial before committing.,delayed approvals,needs more evidence,custom alerts
+C002,Integration with our existing systems looks difficult.,delayed approvals,redundant tool,role-based permissions
+C002,Integration with our existing systems looks difficult.,delayed approvals,integration risk,offline mode
+C003,Too complex for our team to adopt quickly.,delayed approvals,complexity,offline mode
+C003,Not sure this solves a problem we actually have.,slow reporting,pricing,API access
+C003,This would save our team hours every week.,lack of visibility,readiness,API access
+C003,We would pay for this today if it were ready.,compliance overhead,readiness,custom alerts
+C003,The demo answered questions we've had for months.,compliance overhead,readiness,multi-language support
+C003,"Interesting idea, need to see more before deciding.",duplicate work,needs more evidence,offline mode
+C003,Integration with our existing systems looks difficult.,poor forecasting,pricing,API access
+C003,Too complex for our team to adopt quickly.,duplicate work,redundant tool,mobile app
+C003,Integration with our existing systems looks difficult.,duplicate work,complexity,role-based permissions
+C003,Pricing would need to be very low for us to consider it.,manual data entry,integration risk,multi-language support
+C003,We would pay for this today if it were ready.,duplicate work,value/ROI,multi-language support
+C003,Would like a longer trial before committing.,duplicate work,needs more evidence,mobile app
+C003,Finally something that fits how we actually work.,manual data entry,value/ROI,mobile app
+C003,Too complex for our team to adopt quickly.,compliance overhead,pricing,role-based permissions
+C003,Pricing would need to be very low for us to consider it.,duplicate work,integration risk,offline mode
+C003,Too complex for our team to adopt quickly.,duplicate work,redundant tool,custom alerts
+C003,Pricing would need to be very low for us to consider it.,poor forecasting,redundant tool,API access
+C003,We already have a tool that does most of this.,compliance overhead,redundant tool,multi-language support
+C003,The demo answered questions we've had for months.,poor forecasting,value/ROI,offline mode
+C003,The demo answered questions we've had for months.,delayed approvals,value/ROI,custom alerts
+C003,Our manager already asked when this can go live.,compliance overhead,readiness,custom alerts
+C003,Finally something that fits how we actually work.,manual data entry,readiness,offline mode
+C003,Integration with our existing systems looks difficult.,lack of visibility,integration risk,multi-language support
+C003,Finally something that fits how we actually work.,slow reporting,readiness,offline mode
+C003,Our manager already asked when this can go live.,poor forecasting,readiness,role-based permissions
+C003,This would save our team hours every week.,compliance overhead,value/ROI,mobile app
+C003,Finally something that fits how we actually work.,poor forecasting,value/ROI,role-based permissions
+C004,Pricing would need to be very low for us to consider it.,delayed approvals,complexity,mobile app
+C004,Our manager already asked when this can go live.,compliance overhead,value/ROI,API access
+C004,Integration with our existing systems looks difficult.,slow reporting,integration risk,custom alerts
+C004,Finally something that fits how we actually work.,compliance overhead,value/ROI,multi-language support
+C004,The demo answered questions we've had for months.,delayed approvals,value/ROI,custom alerts
+C004,This would save our team hours every week.,lack of visibility,readiness,multi-language support
+C004,"Interesting idea, need to see more before deciding.",lack of visibility,needs more evidence,custom alerts
+C004,The demo answered questions we've had for months.,manual data entry,value/ROI,mobile app
+C004,"Interesting idea, need to see more before deciding.",manual data entry,needs more evidence,role-based permissions
+C004,We already have a tool that does most of this.,lack of visibility,integration risk,custom alerts
+C004,Not sure this solves a problem we actually have.,duplicate work,redundant tool,API access
+C004,We would pay for this today if it were ready.,compliance overhead,readiness,custom alerts
+C004,Finally something that fits how we actually work.,lack of visibility,readiness,mobile app
+C004,Pricing would need to be very low for us to consider it.,slow reporting,integration risk,multi-language support
+C004,Integration with our existing systems looks difficult.,delayed approvals,complexity,offline mode
+C004,Not sure this solves a problem we actually have.,slow reporting,redundant tool,API access
+C004,The demo answered questions we've had for months.,lack of visibility,value/ROI,role-based permissions
+C004,We already have a tool that does most of this.,duplicate work,pricing,multi-language support
+C005,Our manager already asked when this can go live.,slow reporting,value/ROI,custom alerts
+C005,Our manager already asked when this can go live.,manual data entry,value/ROI,role-based permissions
+C005,We would pay for this today if it were ready.,duplicate work,value/ROI,API access
+C005,The demo answered questions we've had for months.,poor forecasting,readiness,mobile app
+C005,We would pay for this today if it were ready.,compliance overhead,readiness,offline mode
+C005,Not sure this solves a problem we actually have.,duplicate work,redundant tool,role-based permissions
+C005,We already have a tool that does most of this.,compliance overhead,pricing,role-based permissions
+C005,We would pay for this today if it were ready.,poor forecasting,value/ROI,offline mode
+C005,Not sure this solves a problem we actually have.,delayed approvals,redundant tool,API access
+C005,Too complex for our team to adopt quickly.,lack of visibility,integration risk,role-based permissions
+C005,We already have a tool that does most of this.,lack of visibility,pricing,multi-language support
+C005,We already have a tool that does most of this.,manual data entry,integration risk,multi-language support
+C005,Finally something that fits how we actually work.,compliance overhead,readiness,mobile app
+C006,We would pay for this today if it were ready.,poor forecasting,value/ROI,offline mode
+C006,We already have a tool that does most of this.,duplicate work,complexity,custom alerts
+C006,Not sure this solves a problem we actually have.,duplicate work,redundant tool,mobile app
+C006,Too complex for our team to adopt quickly.,duplicate work,pricing,API access
+C006,Would like a longer trial before committing.,manual data entry,needs more evidence,role-based permissions
+C006,Integration with our existing systems looks difficult.,delayed approvals,redundant tool,role-based permissions
+C006,Too complex for our team to adopt quickly.,delayed approvals,integration risk,multi-language support
+C006,This would save our team hours every week.,slow reporting,readiness,custom alerts
+C006,Would like a longer trial before committing.,lack of visibility,needs more evidence,role-based permissions
+C006,Not sure this solves a problem we actually have.,lack of visibility,pricing,role-based permissions
+C006,Finally something that fits how we actually work.,compliance overhead,value/ROI,API access
+C006,Would like a longer trial before committing.,slow reporting,needs more evidence,role-based permissions
+C006,Integration with our existing systems looks difficult.,manual data entry,pricing,mobile app
+C006,The demo answered questions we've had for months.,delayed approvals,readiness,offline mode
+C006,We would pay for this today if it were ready.,lack of visibility,value/ROI,role-based permissions
+C006,We would pay for this today if it were ready.,manual data entry,value/ROI,multi-language support
+C006,We would pay for this today if it were ready.,compliance overhead,value/ROI,offline mode
+C006,Would like a longer trial before committing.,slow reporting,needs more evidence,role-based permissions
+C006,Would like a longer trial before committing.,lack of visibility,needs more evidence,role-based permissions
+C006,Pricing would need to be very low for us to consider it.,lack of visibility,complexity,multi-language support
+C006,Pricing would need to be very low for us to consider it.,manual data entry,redundant tool,custom alerts
+C006,The demo answered questions we've had for months.,manual data entry,readiness,multi-language support
+C006,Our manager already asked when this can go live.,manual data entry,readiness,mobile app
+C006,We would pay for this today if it were ready.,poor forecasting,readiness,multi-language support
+C006,Pricing would need to be very low for us to consider it.,poor forecasting,integration risk,offline mode
+C007,The demo answered questions we've had for months.,delayed approvals,readiness,role-based permissions
+C007,This would save our team hours every week.,slow reporting,value/ROI,custom alerts
+C007,"Interesting idea, need to see more before deciding.",duplicate work,needs more evidence,mobile app
+C007,Pricing would need to be very low for us to consider it.,duplicate work,complexity,mobile app
+C007,The demo answered questions we've had for months.,slow reporting,readiness,multi-language support
+C007,We would pay for this today if it were ready.,poor forecasting,value/ROI,custom alerts
+C007,We already have a tool that does most of this.,delayed approvals,integration risk,custom alerts
+C008,Integration with our existing systems looks difficult.,lack of visibility,pricing,multi-language support
+C008,"Interesting idea, need to see more before deciding.",lack of visibility,needs more evidence,custom alerts
+C008,Pricing would need to be very low for us to consider it.,compliance overhead,complexity,role-based permissions
+C008,Integration with our existing systems looks difficult.,slow reporting,complexity,multi-language support
+C008,Pricing would need to be very low for us to consider it.,compliance overhead,redundant tool,offline mode
+C008,We already have a tool that does most of this.,poor forecasting,pricing,role-based permissions
+C008,Finally something that fits how we actually work.,lack of visibility,value/ROI,multi-language support
+C008,Too complex for our team to adopt quickly.,duplicate work,complexity,multi-language support
+C008,Integration with our existing systems looks difficult.,slow reporting,redundant tool,mobile app
+C008,"Interesting idea, need to see more before deciding.",manual data entry,needs more evidence,multi-language support
+C008,Too complex for our team to adopt quickly.,delayed approvals,pricing,role-based permissions
+C008,Too complex for our team to adopt quickly.,delayed approvals,redundant tool,custom alerts
+C008,This would save our team hours every week.,slow reporting,readiness,role-based permissions
+C008,Would like a longer trial before committing.,poor forecasting,needs more evidence,offline mode
+C008,Pricing would need to be very low for us to consider it.,duplicate work,complexity,mobile app
+C008,This would save our team hours every week.,slow reporting,value/ROI,multi-language support
+C008,Too complex for our team to adopt quickly.,delayed approvals,integration risk,mobile app
+C008,Depends on how it performs at scale.,slow reporting,needs more evidence,API access
+C008,We would pay for this today if it were ready.,duplicate work,readiness,mobile app
+C008,Pricing would need to be very low for us to consider it.,poor forecasting,integration risk,role-based permissions
+C008,Our manager already asked when this can go live.,delayed approvals,readiness,API access
+C008,We already have a tool that does most of this.,delayed approvals,complexity,multi-language support
+C008,Would like a longer trial before committing.,duplicate work,needs more evidence,custom alerts
+C008,The demo answered questions we've had for months.,duplicate work,value/ROI,API access
+C009,We would pay for this today if it were ready.,manual data entry,value/ROI,custom alerts
+C009,Too complex for our team to adopt quickly.,poor forecasting,pricing,API access
+C009,Not sure this solves a problem we actually have.,manual data entry,integration risk,custom alerts
+C009,We would pay for this today if it were ready.,manual data entry,value/ROI,custom alerts
+C009,Too complex for our team to adopt quickly.,duplicate work,integration risk,offline mode
+C010,Too complex for our team to adopt quickly.,compliance overhead,pricing,mobile app
+C010,We would pay for this today if it were ready.,manual data entry,value/ROI,multi-language support
+C010,We would pay for this today if it were ready.,poor forecasting,value/ROI,multi-language support
+C010,Integration with our existing systems looks difficult.,compliance overhead,integration risk,mobile app
+C010,Not sure this solves a problem we actually have.,compliance overhead,complexity,custom alerts
+C010,Too complex for our team to adopt quickly.,manual data entry,complexity,custom alerts
+C010,We would pay for this today if it were ready.,duplicate work,value/ROI,custom alerts
+C010,We would pay for this today if it were ready.,manual data entry,value/ROI,offline mode
+C010,Not sure this solves a problem we actually have.,poor forecasting,redundant tool,mobile app
+C010,Finally something that fits how we actually work.,slow reporting,readiness,mobile app
+C010,We would pay for this today if it were ready.,poor forecasting,value/ROI,role-based permissions
+C010,Pricing would need to be very low for us to consider it.,duplicate work,pricing,custom alerts
+C010,This would save our team hours every week.,duplicate work,value/ROI,role-based permissions
+C010,Integration with our existing systems looks difficult.,compliance overhead,integration risk,API access
+C010,Integration with our existing systems looks difficult.,manual data entry,redundant tool,role-based permissions
+C010,Would like a longer trial before committing.,slow reporting,needs more evidence,mobile app
+C010,Not sure this solves a problem we actually have.,lack of visibility,pricing,custom alerts
+C010,We would pay for this today if it were ready.,poor forecasting,value/ROI,multi-language support
+C010,Finally something that fits how we actually work.,manual data entry,readiness,custom alerts
+C010,Finally something that fits how we actually work.,compliance overhead,value/ROI,API access
+C010,We would pay for this today if it were ready.,manual data entry,value/ROI,API access
+C010,Pricing would need to be very low for us to consider it.,delayed approvals,integration risk,custom alerts
+C010,We would pay for this today if it were ready.,slow reporting,readiness,role-based permissions
+C010,We would pay for this today if it were ready.,slow reporting,value/ROI,role-based permissions
+C010,Would like a longer trial before committing.,duplicate work,needs more evidence,mobile app
+C010,Pricing would need to be very low for us to consider it.,delayed approvals,redundant tool,offline mode
+C011,The demo answered questions we've had for months.,duplicate work,readiness,role-based permissions
+C011,"Interesting idea, need to see more before deciding.",poor forecasting,needs more evidence,offline mode
+C011,We already have a tool that does most of this.,manual data entry,complexity,multi-language support
+C011,"Interesting idea, need to see more before deciding.",manual data entry,needs more evidence,mobile app
+C011,This would save our team hours every week.,poor forecasting,value/ROI,custom alerts
+C011,We already have a tool that does most of this.,poor forecasting,complexity,multi-language support
+C011,We would pay for this today if it were ready.,poor forecasting,readiness,multi-language support
+C011,Integration with our existing systems looks difficult.,duplicate work,redundant tool,offline mode
+C011,This would save our team hours every week.,delayed approvals,value/ROI,mobile app
+C011,This would save our team hours every week.,slow reporting,readiness,custom alerts
+C011,Integration with our existing systems looks difficult.,poor forecasting,integration risk,role-based permissions
+C011,This would save our team hours every week.,duplicate work,readiness,offline mode
+C011,Finally something that fits how we actually work.,compliance overhead,value/ROI,offline mode
+C011,We would pay for this today if it were ready.,manual data entry,value/ROI,offline mode
+C011,Too complex for our team to adopt quickly.,compliance overhead,redundant tool,role-based permissions
+C011,Integration with our existing systems looks difficult.,lack of visibility,complexity,offline mode
+C011,"Interesting idea, need to see more before deciding.",poor forecasting,needs more evidence,role-based permissions
+C011,Not sure this solves a problem we actually have.,delayed approvals,redundant tool,custom alerts
+C011,This would save our team hours every week.,delayed approvals,value/ROI,role-based permissions
+C011,Would like a longer trial before committing.,slow reporting,needs more evidence,multi-language support
+C011,The demo answered questions we've had for months.,lack of visibility,value/ROI,custom alerts
+C011,"Interesting idea, need to see more before deciding.",compliance overhead,needs more evidence,custom alerts
+C011,"Interesting idea, need to see more before deciding.",lack of visibility,needs more evidence,multi-language support
+C011,"Interesting idea, need to see more before deciding.",delayed approvals,needs more evidence,mobile app
+C011,We already have a tool that does most of this.,lack of visibility,pricing,mobile app
+C012,Our manager already asked when this can go live.,compliance overhead,value/ROI,mobile app
+C012,This would save our team hours every week.,delayed approvals,readiness,API access
+C012,Our manager already asked when this can go live.,poor forecasting,readiness,role-based permissions
+C012,Our manager already asked when this can go live.,compliance overhead,readiness,custom alerts
+C012,"Interesting idea, need to see more before deciding.",compliance overhead,needs more evidence,role-based permissions
+C013,We would pay for this today if it were ready.,compliance overhead,readiness,offline mode
+C013,Pricing would need to be very low for us to consider it.,duplicate work,redundant tool,role-based permissions
+C013,Would like a longer trial before committing.,manual data entry,needs more evidence,offline mode
+C013,"Interesting idea, need to see more before deciding.",manual data entry,needs more evidence,role-based permissions
+C013,Pricing would need to be very low for us to consider it.,compliance overhead,integration risk,mobile app
+C013,Integration with our existing systems looks difficult.,lack of visibility,integration risk,offline mode
+C013,This would save our team hours every week.,manual data entry,value/ROI,custom alerts
+C013,We would pay for this today if it were ready.,slow reporting,value/ROI,offline mode
+C013,Pricing would need to be very low for us to consider it.,lack of visibility,redundant tool,multi-language support
+C013,This would save our team hours every week.,slow reporting,value/ROI,custom alerts
+C013,We would pay for this today if it were ready.,lack of visibility,readiness,offline mode
+C013,We already have a tool that does most of this.,manual data entry,complexity,API access
+C013,Too complex for our team to adopt quickly.,lack of visibility,redundant tool,API access
+C013,Pricing would need to be very low for us to consider it.,compliance overhead,pricing,multi-language support
+C013,"Interesting idea, need to see more before deciding.",slow reporting,needs more evidence,mobile app
+C013,Our manager already asked when this can go live.,manual data entry,readiness,offline mode
+C013,Our manager already asked when this can go live.,poor forecasting,value/ROI,role-based permissions
+C013,Not sure this solves a problem we actually have.,compliance overhead,pricing,API access
+C013,Too complex for our team to adopt quickly.,delayed approvals,integration risk,multi-language support
+C013,This would save our team hours every week.,manual data entry,value/ROI,mobile app
+C013,Too complex for our team to adopt quickly.,manual data entry,integration risk,offline mode
+C013,Pricing would need to be very low for us to consider it.,delayed approvals,pricing,mobile app
+C013,Pricing would need to be very low for us to consider it.,manual data entry,redundant tool,API access
+C013,We would pay for this today if it were ready.,compliance overhead,readiness,multi-language support
+C013,Our manager already asked when this can go live.,manual data entry,value/ROI,mobile app
+C013,Too complex for our team to adopt quickly.,slow reporting,redundant tool,multi-language support
+C013,Depends on how it performs at scale.,delayed approvals,needs more evidence,custom alerts
+C013,Our manager already asked when this can go live.,delayed approvals,readiness,API access
+C013,Finally something that fits how we actually work.,delayed approvals,readiness,role-based permissions
+C013,Too complex for our team to adopt quickly.,delayed approvals,redundant tool,multi-language support
+C014,Finally something that fits how we actually work.,poor forecasting,value/ROI,custom alerts
+C014,We already have a tool that does most of this.,delayed approvals,complexity,mobile app
+C014,Would like a longer trial before committing.,compliance overhead,needs more evidence,multi-language support
+C014,Pricing would need to be very low for us to consider it.,manual data entry,integration risk,mobile app
+C014,Our manager already asked when this can go live.,delayed approvals,readiness,mobile app
+C014,Pricing would need to be very low for us to consider it.,lack of visibility,pricing,API access
+C014,We already have a tool that does most of this.,lack of visibility,pricing,offline mode
+C014,Pricing would need to be very low for us to consider it.,duplicate work,integration risk,offline mode
+C014,Too complex for our team to adopt quickly.,manual data entry,pricing,role-based permissions
+C014,This would save our team hours every week.,slow reporting,value/ROI,multi-language support
+C014,Integration with our existing systems looks difficult.,lack of visibility,complexity,multi-language support
+C014,Would like a longer trial before committing.,poor forecasting,needs more evidence,multi-language support
+C014,Depends on how it performs at scale.,lack of visibility,needs more evidence,mobile app
+C014,Our manager already asked when this can go live.,compliance overhead,readiness,offline mode
+C014,Finally something that fits how we actually work.,duplicate work,value/ROI,multi-language support
+C014,Our manager already asked when this can go live.,poor forecasting,readiness,mobile app
+C014,We would pay for this today if it were ready.,delayed approvals,value/ROI,API access
+C015,Pricing would need to be very low for us to consider it.,duplicate work,integration risk,API access
+C015,Depends on how it performs at scale.,manual data entry,needs more evidence,custom alerts
+C015,Too complex for our team to adopt quickly.,duplicate work,complexity,multi-language support
+C015,Our manager already asked when this can go live.,duplicate work,readiness,custom alerts
+C015,Integration with our existing systems looks difficult.,poor forecasting,redundant tool,multi-language support
+C015,Our manager already asked when this can go live.,compliance overhead,readiness,custom alerts
+C015,Too complex for our team to adopt quickly.,compliance overhead,redundant tool,offline mode
+C015,The demo answered questions we've had for months.,poor forecasting,readiness,custom alerts
+C015,"Interesting idea, need to see more before deciding.",compliance overhead,needs more evidence,API access
+C015,Too complex for our team to adopt quickly.,delayed approvals,complexity,offline mode
+C015,Integration with our existing systems looks difficult.,poor forecasting,redundant tool,offline mode
+C015,We already have a tool that does most of this.,manual data entry,integration risk,role-based permissions
+C015,Depends on how it performs at scale.,lack of visibility,needs more evidence,role-based permissions
+C015,Would like a longer trial before committing.,lack of visibility,needs more evidence,mobile app
+C015,"Interesting idea, need to see more before deciding.",compliance overhead,needs more evidence,custom alerts
+C015,We would pay for this today if it were ready.,slow reporting,readiness,API access
+C015,Too complex for our team to adopt quickly.,manual data entry,complexity,API access
+C015,Finally something that fits how we actually work.,delayed approvals,readiness,offline mode
+C015,Not sure this solves a problem we actually have.,duplicate work,pricing,offline mode
+C015,Our manager already asked when this can go live.,compliance overhead,value/ROI,custom alerts
+C015,Would like a longer trial before committing.,lack of visibility,needs more evidence,role-based permissions
+C015,"Interesting idea, need to see more before deciding.",slow reporting,needs more evidence,API access
+C015,We would pay for this today if it were ready.,slow reporting,readiness,role-based permissions
+C015,We already have a tool that does most of this.,lack of visibility,pricing,API access
+C015,Too complex for our team to adopt quickly.,compliance overhead,complexity,custom alerts
+C015,Integration with our existing systems looks difficult.,delayed approvals,pricing,mobile app
+C015,The demo answered questions we've had for months.,poor forecasting,value/ROI,role-based permissions
+C015,Would like a longer trial before committing.,slow reporting,needs more evidence,custom alerts
+C015,This would save our team hours every week.,duplicate work,value/ROI,offline mode
+C015,Depends on how it performs at scale.,slow reporting,needs more evidence,mobile app
+C015,Would like a longer trial before committing.,compliance overhead,needs more evidence,role-based permissions
+C016,We already have a tool that does most of this.,delayed approvals,redundant tool,API access
+C016,Depends on how it performs at scale.,manual data entry,needs more evidence,offline mode
+C016,Not sure this solves a problem we actually have.,compliance overhead,pricing,role-based permissions
+C017,Pricing would need to be very low for us to consider it.,slow reporting,pricing,multi-language support
+C017,Integration with our existing systems looks difficult.,manual data entry,pricing,multi-language support
+C017,Finally something that fits how we actually work.,manual data entry,value/ROI,custom alerts
+C017,Finally something that fits how we actually work.,duplicate work,readiness,API access
+C017,Finally something that fits how we actually work.,poor forecasting,value/ROI,multi-language support
+C017,Our manager already asked when this can go live.,delayed approvals,readiness,role-based permissions
+C017,We would pay for this today if it were ready.,manual data entry,value/ROI,role-based permissions
+C017,Integration with our existing systems looks difficult.,lack of visibility,integration risk,custom alerts
+C018,Too complex for our team to adopt quickly.,slow reporting,redundant tool,offline mode
+C018,Pricing would need to be very low for us to consider it.,lack of visibility,complexity,custom alerts
+C018,Finally something that fits how we actually work.,delayed approvals,value/ROI,multi-language support
+C018,Integration with our existing systems looks difficult.,poor forecasting,integration risk,offline mode
+C018,We would pay for this today if it were ready.,poor forecasting,readiness,multi-language support
+C018,This would save our team hours every week.,slow reporting,readiness,role-based permissions
+C018,The demo answered questions we've had for months.,delayed approvals,value/ROI,mobile app
+C018,We would pay for this today if it were ready.,delayed approvals,readiness,custom alerts
+C018,This would save our team hours every week.,slow reporting,readiness,offline mode
+C018,Our manager already asked when this can go live.,delayed approvals,readiness,mobile app
+C018,The demo answered questions we've had for months.,poor forecasting,readiness,offline mode
+C018,We would pay for this today if it were ready.,manual data entry,value/ROI,offline mode
+C018,We would pay for this today if it were ready.,delayed approvals,value/ROI,role-based permissions
+C018,Our manager already asked when this can go live.,compliance overhead,value/ROI,API access
+C018,Pricing would need to be very low for us to consider it.,delayed approvals,complexity,role-based permissions
+C018,Finally something that fits how we actually work.,duplicate work,value/ROI,mobile app
+C018,Integration with our existing systems looks difficult.,manual data entry,pricing,custom alerts
+C018,Our manager already asked when this can go live.,slow reporting,value/ROI,API access
+C018,Too complex for our team to adopt quickly.,lack of visibility,redundant tool,API access
+C018,We already have a tool that does most of this.,duplicate work,pricing,mobile app
